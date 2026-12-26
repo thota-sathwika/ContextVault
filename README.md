@@ -306,43 +306,61 @@ Responsible for:
 
 ## 8. Project Structure
 
+ContextVault is organized into two main parts: a React frontend and a Python FastAPI backend.
+
 ```text
 ContextVault/
-|
-|-- backend/
-|   |
-|   |-- app/
-|   |   |
-|   |   |-- agent/
-|   |   |   |-- gemini_agent.py
-|   |   |
-|   |   |-- api/
-|   |   |   |-- memories.py
-|   |   |
-|   |   |-- database/
-|   |   |   |-- mongodb.py
-|   |   |
-|   |   |-- main.py
-|   |
-|   |-- requirements.txt
-|   |-- .env
-|
-|-- frontend/
-|   |
-|   |-- src/
-|   |   |-- App.jsx
-|   |   |-- App.css
-|   |   |-- ...
-|   |
-|   |-- public/
-|   |-- package.json
-|   |-- vite.config.js
-|
-|-- .gitignore
-|-- README.md
+│
+├── backend/                         # Backend application
+│   ├── app/
+│   │   ├── agent/
+│   │   │   └── gemini_agent.py       # Gemini AI integration and response generation
+│   │   │
+│   │   ├── api/
+│   │   │   └── memories.py           # REST APIs for creating, retrieving,
+│   │   │                            # asking questions and deleting memories
+│   │   │
+│   │   ├── database/
+│   │   │   └── mongodb.py             # MongoDB Atlas connection
+│   │   │
+│   │   └── main.py                    # FastAPI application entry point,
+│   │                                  # API routes and Sentry initialization
+│   │
+│   ├── requirements.txt              # Python dependencies
+│   └── .env                          # Environment variables and API credentials
+│
+├── frontend/                         # React frontend application
+│   ├── public/                       # Static assets
+│   ├── src/
+│   │   ├── App.jsx                   # Main dashboard and application interface
+│   │   └── ...                       # Supporting components and styles
+│   │
+│   ├── package.json                  # Frontend dependencies and scripts
+│   └── index.html                    # Main HTML entry point
+│
+├── .gitignore                        # Files excluded from Git
+└── README.md                         # Project documentation
 ```
 
----
+### Key Directory Responsibilities
+
+| Directory / File | Description |
+|---|---|
+| `backend/app/agent/` | Integrates Google Gemini to generate context-aware AI responses. |
+| `backend/app/api/` | Implements memory management and retrieval endpoints. |
+| `backend/app/database/` | Handles MongoDB Atlas connectivity and database operations. |
+| `backend/app/main.py` | Initializes FastAPI, middleware, routes and Sentry monitoring. |
+| `frontend/src/` | Contains the React interface and dashboard functionality. |
+| `backend/requirements.txt` | Lists the Python packages required by the backend. |
+| `frontend/package.json` | Defines frontend dependencies and development scripts. |
+
+### Application Architecture
+
+- **Frontend:** React and Vite provide the user interface.
+- **Backend:** FastAPI processes requests and coordinates memory operations.
+- **Database:** MongoDB Atlas stores persistent memories.
+- **AI Engine:** Google Gemini generates responses using retrieved memory context.
+- **Monitoring:** Sentry tracks backend errors, traces and AI operations.
 
 ## 9. Memory Retrieval Approach
 
