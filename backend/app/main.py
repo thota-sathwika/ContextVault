@@ -66,11 +66,12 @@ app = FastAPI(
 
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=[
-        "http://localhost:5173",
-        "http://127.0.0.1:5173",
-        "https://contextvault-agent-memory-iwefftgie-thota-sathwika.vercel.app",
-    ],
+   allow_origins=[
+    "http://localhost:5173",
+    "http://127.0.0.1:5173",
+    "https://contextvault-agent-memory-iwefftgie-thota-sathwika.vercel.app",
+    "https://contextvault-agent-memory-lvowza61f-thota-sathwika.vercel.app",
+],
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
