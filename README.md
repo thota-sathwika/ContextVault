@@ -1,10 +1,10 @@
-\# 🧠 ContextVault
+﻿# ContextVault
 
-\### AI-Powered Agent Memory Intelligence Platform
+### AI-Powered Agent Memory Intelligence Platform
 
 
 
-\*\*Giving AI agents the ability to remember, retrieve, and use information across interactions.\*\*
+**Giving AI agents the ability to remember, retrieve, and use information across interactions.**
 
 
 
@@ -16,69 +16,69 @@ Traditional AI interactions often treat every question as an independent request
 
 
 
-Built with \*\*React, FastAPI, MongoDB Atlas, Google Gemini, and Sentry\*\*, ContextVault combines memory management, intelligent retrieval, AI-powered response generation, and backend observability in one platform.
+Built with **React, FastAPI, MongoDB Atlas, Google Gemini, and Sentry**, ContextVault combines memory management, intelligent retrieval, AI-powered response generation, and backend observability in one platform.
 
 
 
-\---
+---
 
 
 
-\## 📌 Table of Contents
+## ðŸ“Œ Table of Contents
 
 
 
-\- Overview
+- Overview
 
-\- Problem Statement
+- Problem Statement
 
-\- Solution
+- Solution
 
-\- Key Features
+- Key Features
 
-\- How It Works
+- How It Works
 
-\- System Architecture
+- System Architecture
 
-\- Technology Stack
+- Technology Stack
 
-\- Project Structure
+- Project Structure
 
-\- Memory Retrieval Approach
+- Memory Retrieval Approach
 
-\- AI Agent Integration
+- AI Agent Integration
 
-\- Database Design
+- Database Design
 
-\- API Reference
+- API Reference
 
-\- Observability with Sentry
+- Observability with Sentry
 
-\- Installation and Setup
+- Installation and Setup
 
-\- Environment Configuration
+- Environment Configuration
 
-\- Running the Application
+- Running the Application
 
-\- Deployment
+- Deployment
 
-\- Security Considerations
+- Security Considerations
 
-\- Challenges and Learnings
+- Challenges and Learnings
 
-\- Future Enhancements
+- Future Enhancements
 
-\- Author
+- Author
 
-\- Live Links
-
-
-
-\---
+- Live Links
 
 
 
-\## 1. Overview
+---
+
+
+
+## 1. Overview
 
 
 
@@ -90,19 +90,19 @@ It provides an interactive dashboard where users can:
 
 
 
-\- Store personal information, preferences, technical knowledge, and project details.
+- Store personal information, preferences, technical knowledge, and project details.
 
-\- View and manage previously stored memories.
+- View and manage previously stored memories.
 
-\- Search for relevant memories using a custom retrieval algorithm.
+- Search for relevant memories using a custom retrieval algorithm.
 
-\- Interact with an AI agent through an Agent Playground.
+- Interact with an AI agent through an Agent Playground.
 
-\- Generate responses using relevant retrieved memory context.
+- Generate responses using relevant retrieved memory context.
 
-\- Ask general questions even when no relevant memories are available.
+- Ask general questions even when no relevant memories are available.
 
-\- Monitor backend execution and AI operations through Sentry instrumentation.
+- Monitor backend execution and AI operations through Sentry instrumentation.
 
 
 
@@ -110,7 +110,7 @@ The platform demonstrates how persistent memory can improve the continuity and c
 
 
 
-\## 2. Problem Statement
+## 2. Problem Statement
 
 
 
@@ -122,23 +122,23 @@ This creates several problems:
 
 
 
-\- Users repeatedly provide the same background information.
+- Users repeatedly provide the same background information.
 
-\- AI agents may lack context about previous projects or preferences.
+- AI agents may lack context about previous projects or preferences.
 
-\- Conversations can become disconnected.
+- Conversations can become disconnected.
 
-\- Important information becomes difficult to reuse.
+- Important information becomes difficult to reuse.
 
-\- Developers have limited visibility into memory retrieval and AI execution.
-
-
-
-\*\*The central problem:\*\* How can an AI agent access relevant information from previous interactions and use it to produce more context-aware responses?
+- Developers have limited visibility into memory retrieval and AI execution.
 
 
 
-\## 3. Proposed Solution
+**The central problem:** How can an AI agent access relevant information from previous interactions and use it to produce more context-aware responses?
+
+
+
+## 3. Proposed Solution
 
 
 
@@ -158,17 +158,17 @@ This creates a workflow where the AI agent can:
 
 
 
-1\. Receive a user's question.
+1. Receive a user's question.
 
-2\. Search the stored memory collection.
+2. Search the stored memory collection.
 
-3\. Rank potentially relevant memories.
+3. Rank potentially relevant memories.
 
-4\. Construct contextual input.
+4. Construct contextual input.
 
-5\. Generate an AI response.
+5. Generate an AI response.
 
-6\. Return the answer along with retrieval and token-usage information.
+6. Return the answer along with retrieval and token-usage information.
 
 
 
@@ -176,11 +176,11 @@ When no useful memory is found, the agent can still answer general knowledge que
 
 
 
-\## 4. Key Features
+## 4. Key Features
 
 
 
-\### 🗂️ Memory Management
+### ðŸ—‚ï¸ Memory Management
 
 
 
@@ -188,19 +188,19 @@ A persistent memory management system backed by MongoDB Atlas.
 
 
 
-\- Create new memories.
+- Create new memories.
 
-\- View stored memories.
+- View stored memories.
 
-\- Retrieve existing memory records.
+- Retrieve existing memory records.
 
-\- Delete memories when they are no longer needed.
+- Delete memories when they are no longer needed.
 
-\- Maintain information across separate interactions.
+- Maintain information across separate interactions.
 
 
 
-\### 🔍 Intelligent Memory Retrieval
+### ðŸ” Intelligent Memory Retrieval
 
 
 
@@ -212,15 +212,15 @@ It uses:
 
 
 
-\- Keyword matching.
+- Keyword matching.
 
-\- Synonym-based matching.
+- Synonym-based matching.
 
-\- Intent-based scoring.
+- Intent-based scoring.
 
-\- Relevance ranking.
+- Relevance ranking.
 
-\- Top-K memory retrieval.
+- Top-K memory retrieval.
 
 
 
@@ -228,7 +228,7 @@ The retrieval system selects relevant information before passing it to the AI mo
 
 
 
-\### 🤖 AI Agent Playground
+### ðŸ¤– AI Agent Playground
 
 
 
@@ -240,15 +240,15 @@ Users can ask questions such as:
 
 
 
-\- What are my development preferences?
+- What are my development preferences?
 
-\- Which projects have I built?
+- Which projects have I built?
 
-\- What technologies have I used?
+- What technologies have I used?
 
-\- Explain my ContextVault architecture.
+- Explain my ContextVault architecture.
 
-\- What information do you remember about my projects?
+- What information do you remember about my projects?
 
 
 
@@ -256,7 +256,7 @@ The agent retrieves relevant memory context and uses Google Gemini to generate r
 
 
 
-\### 🧠 Context-Aware Answer Generation
+### ðŸ§  Context-Aware Answer Generation
 
 
 
@@ -272,7 +272,7 @@ The system also supports general questions that do not require personal memory r
 
 
 
-\### 📊 Performance and Execution Monitoring
+### ðŸ“Š Performance and Execution Monitoring
 
 
 
@@ -284,21 +284,21 @@ It monitors important operations such as:
 
 
 
-\- Agent execution.
+- Agent execution.
 
-\- Memory fetching.
+- Memory fetching.
 
-\- Memory ranking.
+- Memory ranking.
 
-\- Gemini response generation.
+- Gemini response generation.
 
-\- AI token usage.
+- AI token usage.
 
-\- Generation duration.
+- Generation duration.
 
 
 
-\### ☁️ Cloud Database Integration
+### â˜ï¸ Cloud Database Integration
 
 
 
@@ -310,11 +310,11 @@ This allows the application to retrieve stored information across different sess
 
 
 
-\---
+---
 
 
 
-\## 5. How ContextVault Works
+## 5. How ContextVault Works
 
 
 
@@ -322,7 +322,7 @@ The application follows a memory retrieval and AI response-generation pipeline.
 
 
 
-\*\*Step 1 — User Input\*\*
+**Step 1 â€” User Input**
 
 
 
@@ -330,7 +330,7 @@ The user submits a question through the React frontend.
 
 
 
-\*\*Step 2 — API Request\*\*
+**Step 2 â€” API Request**
 
 
 
@@ -338,7 +338,7 @@ The frontend sends the question to the FastAPI backend.
 
 
 
-\*\*Step 3 — Memory Retrieval\*\*
+**Step 3 â€” Memory Retrieval**
 
 
 
@@ -346,7 +346,7 @@ The backend searches the MongoDB memory collection and ranks relevant records.
 
 
 
-\*\*Step 4 — Context Construction\*\*
+**Step 4 â€” Context Construction**
 
 
 
@@ -354,7 +354,7 @@ The retrieved memories are prepared as contextual information for the AI agent.
 
 
 
-\*\*Step 5 — Gemini Processing\*\*
+**Step 5 â€” Gemini Processing**
 
 
 
@@ -362,7 +362,7 @@ Google Gemini receives the question and relevant memory context and generates a 
 
 
 
-\*\*Step 6 — Response Delivery\*\*
+**Step 6 â€” Response Delivery**
 
 
 
@@ -370,7 +370,7 @@ The backend returns the generated answer and associated execution information to
 
 
 
-\*\*Step 7 — Observability\*\*
+**Step 7 â€” Observability**
 
 
 
@@ -378,7 +378,7 @@ Sentry instrumentation captures supported execution and performance information.
 
 
 
-\### Workflow Diagram
+### Workflow Diagram
 
 
 
@@ -448,11 +448,11 @@ Sentry instrumentation captures supported execution and performance information.
 
 
 
-\---
+---
 
 
 
-\## 6. System Architecture
+## 6. System Architecture
 
 
 
@@ -460,37 +460,11 @@ ContextVault follows a modular frontend-backend architecture.
 
 
 
-\### Frontend Layer
+### Frontend Layer
 
 
 
-\*\*React + Vite\*\*
-
-
-
-Responsible for:
-
-
-
-\- Rendering the dashboard.
-
-\- Managing user interactions.
-
-\- Displaying stored memories.
-
-\- Sending API requests.
-
-\- Presenting AI-generated responses.
-
-\- Showing retrieval and execution information.
-
-
-
-\### Backend Layer
-
-
-
-\*\*Python + FastAPI\*\*
+**React + Vite**
 
 
 
@@ -498,45 +472,25 @@ Responsible for:
 
 
 
-\- Exposing REST API endpoints.
+- Rendering the dashboard.
 
-\- Managing memory operations.
+- Managing user interactions.
 
-\- Connecting to MongoDB Atlas.
+- Displaying stored memories.
 
-\- Retrieving and ranking memories.
+- Sending API requests.
 
-\- Integrating with Google Gemini.
+- Presenting AI-generated responses.
 
-\- Instrumenting backend operations.
-
-
-
-\### Database Layer
+- Showing retrieval and execution information.
 
 
 
-\*\*MongoDB Atlas\*\*
+### Backend Layer
 
 
 
-Responsible for:
-
-
-
-\- Persisting memory records.
-
-\- Retrieving stored information.
-
-\- Supporting memory management operations.
-
-
-
-\### AI Layer
-
-
-
-\*\*Google Gemini\*\*
+**Python + FastAPI**
 
 
 
@@ -544,21 +498,25 @@ Responsible for:
 
 
 
-\- Processing user questions.
+- Exposing REST API endpoints.
 
-\- Using retrieved memory context.
+- Managing memory operations.
 
-\- Generating natural-language responses.
+- Connecting to MongoDB Atlas.
 
-\- Answering general questions when personal context is unavailable.
+- Retrieving and ranking memories.
+
+- Integrating with Google Gemini.
+
+- Instrumenting backend operations.
 
 
 
-\### Observability Layer
+### Database Layer
 
 
 
-\*\*Sentry\*\*
+**MongoDB Atlas**
 
 
 
@@ -566,21 +524,63 @@ Responsible for:
 
 
 
-\- Backend error monitoring.
+- Persisting memory records.
 
-\- Execution tracing.
+- Retrieving stored information.
 
-\- AI operation instrumentation.
-
-\- Performance and token-usage visibility through configured spans.
+- Supporting memory management operations.
 
 
 
-\---
+### AI Layer
 
 
 
-\## 7. Technology Stack
+**Google Gemini**
+
+
+
+Responsible for:
+
+
+
+- Processing user questions.
+
+- Using retrieved memory context.
+
+- Generating natural-language responses.
+
+- Answering general questions when personal context is unavailable.
+
+
+
+### Observability Layer
+
+
+
+**Sentry**
+
+
+
+Responsible for:
+
+
+
+- Backend error monitoring.
+
+- Execution tracing.
+
+- AI operation instrumentation.
+
+- Performance and token-usage visibility through configured spans.
+
+
+
+---
+
+
+
+## 7. Technology Stack
 
 
 
@@ -620,11 +620,11 @@ Responsible for:
 
 
 
-\---
+---
 
 
 
-\## 8. Project Structure
+## 8. Project Structure
 
 
 
@@ -632,77 +632,77 @@ Responsible for:
 
 ContextVault/
 
-│
+â”‚
 
-├── backend/
+â”œâ”€â”€ backend/
 
-│   │
+â”‚   â”‚
 
-│   ├── app/
+â”‚   â”œâ”€â”€ app/
 
-│   │   ├── agent/
+â”‚   â”‚   â”œâ”€â”€ agent/
 
-│   │   │   └── gemini\_agent.py
+â”‚   â”‚   â”‚   â””â”€â”€ gemini_agent.py
 
-│   │   │
+â”‚   â”‚   â”‚
 
-│   │   ├── api/
+â”‚   â”‚   â”œâ”€â”€ api/
 
-│   │   │   └── memories.py
+â”‚   â”‚   â”‚   â””â”€â”€ memories.py
 
-│   │   │
+â”‚   â”‚   â”‚
 
-│   │   ├── database/
+â”‚   â”‚   â”œâ”€â”€ database/
 
-│   │   │   └── mongodb.py
+â”‚   â”‚   â”‚   â””â”€â”€ mongodb.py
 
-│   │   │
+â”‚   â”‚   â”‚
 
-│   │   └── main.py
+â”‚   â”‚   â””â”€â”€ main.py
 
-│   │
+â”‚   â”‚
 
-│   ├── requirements.txt
+â”‚   â”œâ”€â”€ requirements.txt
 
-│   └── .env
+â”‚   â””â”€â”€ .env
 
-│
+â”‚
 
-├── frontend/
+â”œâ”€â”€ frontend/
 
-│   │
+â”‚   â”‚
 
-│   ├── src/
+â”‚   â”œâ”€â”€ src/
 
-│   │   ├── App.jsx
+â”‚   â”‚   â”œâ”€â”€ App.jsx
 
-│   │   ├── App.css
+â”‚   â”‚   â”œâ”€â”€ App.css
 
-│   │   └── ...
+â”‚   â”‚   â””â”€â”€ ...
 
-│   │
+â”‚   â”‚
 
-│   ├── public/
+â”‚   â”œâ”€â”€ public/
 
-│   ├── package.json
+â”‚   â”œâ”€â”€ package.json
 
-│   └── vite.config.js
+â”‚   â””â”€â”€ vite.config.js
 
-│
+â”‚
 
-├── .gitignore
+â”œâ”€â”€ .gitignore
 
-└── README.md
+â””â”€â”€ README.md
 
 ```
 
 
 
-\---
+---
 
 
 
-\## 9. Memory Retrieval Approach
+## 9. Memory Retrieval Approach
 
 
 
@@ -714,11 +714,11 @@ The retrieval process considers different signals to identify potentially releva
 
 
 
-\### Retrieval Signals
+### Retrieval Signals
 
 
 
-\*\*Keyword Matching\*\*
+**Keyword Matching**
 
 
 
@@ -726,7 +726,7 @@ Compares words and terms from the user's question with stored memory content.
 
 
 
-\*\*Synonym Matching\*\*
+**Synonym Matching**
 
 
 
@@ -734,7 +734,7 @@ Uses predefined synonym relationships to improve matching when users phrase simi
 
 
 
-\*\*Intent-Based Scoring\*\*
+**Intent-Based Scoring**
 
 
 
@@ -742,7 +742,7 @@ Uses question intent and related terms to improve retrieval relevance.
 
 
 
-\*\*Relevance Ranking\*\*
+**Relevance Ranking**
 
 
 
@@ -750,7 +750,7 @@ Assigns scores to candidate memories and ranks them before selecting the top res
 
 
 
-\*\*Top-K Retrieval\*\*
+**Top-K Retrieval**
 
 
 
@@ -758,7 +758,7 @@ Returns a limited set of high-ranking memory records for contextual processing.
 
 
 
-\### Important Implementation Detail
+### Important Implementation Detail
 
 
 
@@ -774,11 +774,11 @@ This is an area planned for future development.
 
 
 
-\---
+---
 
 
 
-\## 10. AI Agent Integration
+## 10. AI Agent Integration
 
 
 
@@ -790,11 +790,11 @@ The agent receives:
 
 
 
-\- The user's current question.
+- The user's current question.
 
-\- Relevant retrieved memories.
+- Relevant retrieved memories.
 
-\- Instructions for generating a contextual response.
+- Instructions for generating a contextual response.
 
 
 
@@ -802,11 +802,11 @@ The model generates an answer based on the supplied information.
 
 
 
-\### Two Supported Question Types
+### Two Supported Question Types
 
 
 
-\*\*Memory-Based Questions\*\*
+**Memory-Based Questions**
 
 
 
@@ -822,7 +822,7 @@ The system retrieves matching stored memories and uses them as context.
 
 
 
-\*\*General Knowledge Questions\*\*
+**General Knowledge Questions**
 
 
 
@@ -842,11 +842,11 @@ This prevents the application from depending on personal memory for every questi
 
 
 
-\---
+---
 
 
 
-\## 11. Database Integration
+## 11. Database Integration
 
 
 
@@ -862,13 +862,13 @@ Memory operations include:
 
 
 
-\- Creating memory records.
+- Creating memory records.
 
-\- Listing stored memories.
+- Listing stored memories.
 
-\- Retrieving relevant memories.
+- Retrieving relevant memories.
 
-\- Deleting memory records.
+- Deleting memory records.
 
 
 
@@ -876,11 +876,11 @@ The database acts as the persistent storage layer, while the retrieval engine de
 
 
 
-\---
+---
 
 
 
-\## 12. API Reference
+## 12. API Reference
 
 
 
@@ -906,7 +906,7 @@ The FastAPI backend exposes REST endpoints for application functionality.
 
 | POST | `/api/memories/ask` | Ask the AI agent |
 
-| DELETE | `/api/memories/{memory\_id}` | Delete a memory |
+| DELETE | `/api/memories/{memory_id}` | Delete a memory |
 
 
 
@@ -914,11 +914,11 @@ Interactive API documentation is provided through FastAPI's Swagger interface at
 
 
 
-\---
+---
 
 
 
-\## 13. Observability with Sentry
+## 13. Observability with Sentry
 
 
 
@@ -926,21 +926,21 @@ Sentry is integrated into the FastAPI backend to provide visibility into importa
 
 
 
-\### Instrumented Operations
+### Instrumented Operations
 
 
 
-\- Agent invocation.
+- Agent invocation.
 
-\- Memory fetching.
+- Memory fetching.
 
-\- Memory ranking.
+- Memory ranking.
 
-\- Gemini response generation.
+- Gemini response generation.
 
 
 
-\### AI Monitoring Information
+### AI Monitoring Information
 
 
 
@@ -948,23 +948,23 @@ The custom Gemini span records supported metadata, including:
 
 
 
-\- Model name.
+- Model name.
 
-\- AI operation name.
+- AI operation name.
 
-\- Number of memories supplied as context.
+- Number of memories supplied as context.
 
-\- Input token count.
+- Input token count.
 
-\- Output token count.
+- Output token count.
 
-\- Total token count.
+- Total token count.
 
-\- Generation duration.
+- Generation duration.
 
 
 
-\### Privacy Considerations
+### Privacy Considerations
 
 
 
@@ -976,11 +976,11 @@ The goal is to monitor application execution without unnecessarily collecting pr
 
 
 
-\---
+---
 
 
 
-\## 14. Installation and Setup
+## 14. Installation and Setup
 
 
 
@@ -988,7 +988,7 @@ Follow these instructions to run ContextVault locally.
 
 
 
-\### Prerequisites
+### Prerequisites
 
 
 
@@ -996,19 +996,19 @@ Install the following:
 
 
 
-\- Python 3.13 or a compatible Python version.
+- Python 3.13 or a compatible Python version.
 
-\- Node.js and npm.
+- Node.js and npm.
 
-\- MongoDB Atlas account.
+- MongoDB Atlas account.
 
-\- Google Gemini API key.
+- Google Gemini API key.
 
-\- Sentry account and DSN (optional).
+- Sentry account and DSN (optional).
 
 
 
-\### Step 1 — Clone the Repository
+### Step 1 â€” Clone the Repository
 
 
 
@@ -1022,7 +1022,7 @@ cd ContextVault
 
 
 
-\### Step 2 — Set Up the Backend
+### Step 2 â€” Set Up the Backend
 
 
 
@@ -1036,7 +1036,7 @@ python -m venv .venv
 
 
 
-.\\.venv\\Scripts\\Activate.ps1
+.\.venv\\Scripts\\Activate.ps1
 
 
 
@@ -1046,7 +1046,7 @@ pip install -r requirements.txt
 
 
 
-\### Step 3 — Configure Environment Variables
+### Step 3 â€” Configure Environment Variables
 
 
 
@@ -1056,13 +1056,13 @@ Create a `.env` file inside the `backend` directory.
 
 ```env
 
-GEMINI\_API\_KEY=your\_gemini\_api\_key
+GEMINI_API_KEY=your_gemini_api_key
 
-MONGODB\_URI=your\_mongodb\_connection\_string
+MONGODB_URI=your_mongodb_connection_string
 
-SENTRY\_DSN=your\_sentry\_dsn
+SENTRY_DSN=your_sentry_dsn
 
-SENTRY\_ENVIRONMENT=development
+SENTRY_ENVIRONMENT=development
 
 ```
 
@@ -1076,7 +1076,7 @@ Never commit your `.env` file to GitHub.
 
 
 
-\### Step 4 — Start the Backend
+### Step 4 â€” Start the Backend
 
 
 
@@ -1086,7 +1086,7 @@ From the project root, run:
 
 ```powershell
 
-.\\backend\\.venv\\Scripts\\python.exe -m uvicorn app.main:app --app-dir backend --reload --host 127.0.0.1 --port 8004
+.\\backend\.venv\\Scripts\\python.exe -m uvicorn app.main:app --app-dir backend --reload --host 127.0.0.1 --port 8004
 
 ```
 
@@ -1116,7 +1116,7 @@ http://127.0.0.1:8004/docs
 
 
 
-\### Step 5 — Set Up the Frontend
+### Step 5 â€” Set Up the Frontend
 
 
 
@@ -1156,15 +1156,15 @@ Ensure the frontend API base URL points to the backend running on port `8004`.
 
 
 
-\---
+---
 
 
 
-\## 15. Deployment
+## 15. Deployment
 
 
 
-\### Backend Deployment — Render
+### Backend Deployment â€” Render
 
 
 
@@ -1194,17 +1194,17 @@ Required environment variables:
 
 
 
-\- `GEMINI\_API\_KEY`
+- `GEMINI_API_KEY`
 
-\- `MONGODB\_URI`
+- `MONGODB_URI`
 
-\- `SENTRY\_DSN`
+- `SENTRY_DSN`
 
-\- `SENTRY\_ENVIRONMENT`
+- `SENTRY_ENVIRONMENT`
 
 
 
-\### Frontend Deployment — Vercel
+### Frontend Deployment â€” Vercel
 
 
 
@@ -1212,7 +1212,7 @@ The React + Vite frontend is intended for deployment through Vercel.
 
 
 
-The production frontend should use the deployed backend URL through the `VITE\_API\_BASE\_URL` environment variable.
+The production frontend should use the deployed backend URL through the `VITE_API_BASE_URL` environment variable.
 
 
 
@@ -1222,7 +1222,7 @@ Example:
 
 ```env
 
-VITE\_API\_BASE\_URL=https://your-render-backend-url
+VITE_API_BASE_URL=https://your-render-backend-url
 
 ```
 
@@ -1232,11 +1232,11 @@ Do not expose Gemini or MongoDB credentials in frontend environment variables.
 
 
 
-\---
+---
 
 
 
-\## 16. Security Considerations
+## 16. Security Considerations
 
 
 
@@ -1248,17 +1248,17 @@ Security practices include:
 
 
 
-\- Keeping API keys outside source code.
+- Keeping API keys outside source code.
 
-\- Excluding `.env` from Git tracking.
+- Excluding `.env` from Git tracking.
 
-\- Using environment variables for production configuration.
+- Using environment variables for production configuration.
 
-\- Restricting database-user permissions.
+- Restricting database-user permissions.
 
-\- Avoiding unnecessary collection of private user content in monitoring.
+- Avoiding unnecessary collection of private user content in monitoring.
 
-\- Configuring CORS to allow only trusted frontend origins in production.
+- Configuring CORS to allow only trusted frontend origins in production.
 
 
 
@@ -1266,11 +1266,11 @@ For production MongoDB access, consider restricting the Atlas IP access list to 
 
 
 
-\---
+---
 
 
 
-\## 17. Challenges and Technical Learnings
+## 17. Challenges and Technical Learnings
 
 
 
@@ -1278,7 +1278,7 @@ Building ContextVault provided practical experience in several areas of software
 
 
 
-\### AI Integration
+### AI Integration
 
 
 
@@ -1286,7 +1286,7 @@ Learned how to integrate a generative AI model into a backend application and pa
 
 
 
-\### Persistent Memory
+### Persistent Memory
 
 
 
@@ -1294,7 +1294,7 @@ Explored how a database-backed memory system can maintain information across sep
 
 
 
-\### Retrieval Engineering
+### Retrieval Engineering
 
 
 
@@ -1302,7 +1302,7 @@ Implemented a custom retrieval and ranking mechanism using keywords, synonyms, a
 
 
 
-\### Backend Development
+### Backend Development
 
 
 
@@ -1310,7 +1310,7 @@ Worked with FastAPI to create REST endpoints and connect different application c
 
 
 
-\### Database Connectivity
+### Database Connectivity
 
 
 
@@ -1318,7 +1318,7 @@ Integrated MongoDB Atlas for cloud-based persistent storage.
 
 
 
-\### Observability
+### Observability
 
 
 
@@ -1326,7 +1326,7 @@ Implemented Sentry instrumentation to monitor backend execution and AI operation
 
 
 
-\### Full-Stack Integration
+### Full-Stack Integration
 
 
 
@@ -1334,11 +1334,11 @@ Connected a React frontend with a Python backend, database, and external AI serv
 
 
 
-\---
+---
 
 
 
-\## 18. Future Enhancements
+## 18. Future Enhancements
 
 
 
@@ -1350,35 +1350,35 @@ Planned improvements include:
 
 
 
-\- \*\*Semantic Memory Search:\*\* Introduce vector embeddings and semantic retrieval.
+- **Semantic Memory Search:** Introduce vector embeddings and semantic retrieval.
 
-\- \*\*Memory Categorization:\*\* Organize memories into projects, preferences, skills, and personal knowledge.
+- **Memory Categorization:** Organize memories into projects, preferences, skills, and personal knowledge.
 
-\- \*\*Improved Ranking:\*\* Combine keyword-based and semantic retrieval.
+- **Improved Ranking:** Combine keyword-based and semantic retrieval.
 
-\- \*\*Conversation History:\*\* Maintain structured conversational context.
+- **Conversation History:** Maintain structured conversational context.
 
-\- \*\*Memory Summarization:\*\* Generate compact summaries from larger memory collections.
+- **Memory Summarization:** Generate compact summaries from larger memory collections.
 
-\- \*\*User Authentication:\*\* Support separate memory spaces for multiple users.
+- **User Authentication:** Support separate memory spaces for multiple users.
 
-\- \*\*Memory Analytics:\*\* Visualize memory usage, retrieval frequency, and relevance.
+- **Memory Analytics:** Visualize memory usage, retrieval frequency, and relevance.
 
-\- \*\*Live Sentry Dashboard:\*\* Connect actual Sentry trace data to the frontend.
+- **Live Sentry Dashboard:** Connect actual Sentry trace data to the frontend.
 
-\- \*\*Advanced Agent Capabilities:\*\* Explore multi-step reasoning and tool-using AI agents.
-
-
-
-\---
+- **Advanced Agent Capabilities:** Explore multi-step reasoning and tool-using AI agents.
 
 
 
-\## 19. Project Goal
+---
 
 
 
-ContextVault explores an important direction in AI application development: \*\*persistent memory for intelligent agents\*\*.
+## 19. Project Goal
+
+
+
+ContextVault explores an important direction in AI application development: **persistent memory for intelligent agents**.
 
 
 
@@ -1390,15 +1390,15 @@ The long-term vision is to create a reusable memory infrastructure that helps AI
 
 
 
-\---
+---
 
 
 
-\## 20. Author
+## 20. Author
 
 
 
-\*\*Thota Sathwika\*\*
+**Thota Sathwika**
 
 
 
@@ -1410,11 +1410,11 @@ Interested in Artificial Intelligence, Machine Learning, Full-Stack Development,
 
 
 
-\---
+---
 
 
 
-\## 🔗 Live Links \& Project Resources
+## ðŸ”— Live Links \& Project Resources
 
 
 
@@ -1428,11 +1428,11 @@ Interested in Artificial Intelligence, Machine Learning, Full-Stack Development,
 
 | GitHub Repository | https://github.com/thota-sathwika/ContextVault |
 
-| Live Application | \[Add Vercel frontend URL] |
+| Live Application | [Add Vercel frontend URL] |
 
-| Backend API | \[Add Render backend URL] |
+| Backend API | [Add Render backend URL] |
 
-| API Documentation | \[Add Render backend URL]/docs |
+| API Documentation | [Add Render backend URL]/docs |
 
 | MongoDB Atlas | https://www.mongodb.com/atlas |
 
@@ -1442,5 +1442,4 @@ Interested in Artificial Intelligence, Machine Learning, Full-Stack Development,
 
 
 
-⭐ \*\*If you find ContextVault interesting, consider giving this repository a star!\*\*
-
+â­ **If you find ContextVault interesting, consider giving this repository a star!**
