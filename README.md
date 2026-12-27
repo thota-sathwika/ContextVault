@@ -725,19 +725,17 @@ Interested in Artificial Intelligence, Machine Learning, Full-Stack Development,
 
 ## 21. Project Links
 
-| Resource | Link |
-|---|---|
-| Live Application | [ContextVault – Vercel](https://contextvault-agent-memory-lvowza61f-thota-sathwika.vercel.app/) |
-| Frontend Hosting | [Vercel](https://vercel.com/) |
-| Backend API | [ContextVault – Render](https://contextvault-backend-zhqa.onrender.com) |
-| API Documentation | [FastAPI Swagger UI](https://contextvault-backend-zhqa.onrender.com/docs) |
-| Backend Health Check | [API Health](https://contextvault-backend-zhqa.onrender.com/api/health) |
-| Database Health Check | [MongoDB Connection Status](https://contextvault-backend-zhqa.onrender.com/api/db-health) |
-| Backend Hosting | [Render](https://render.com/) |
-| Source Code | [GitHub Repository](https://github.com/thota-sathwika/ContextVault) |
-| Database | [MongoDB Atlas](https://cloud.mongodb.com/) |
-| AI Platform | [Google AI Studio](https://aistudio.google.com/) |
-| Observability | [Sentry](https://sentry.io/) |
+- **Live Application:** https://contextvault-agent-memory-lvowza61f-thota-sathwika.vercel.app/
+- **Frontend Hosting:** https://vercel.com/
+- **Backend API:** https://contextvault-backend-zhqa.onrender.com
+- **API Documentation:** https://contextvault-backend-zhqa.onrender.com/docs
+- **Backend Health Check:** https://contextvault-backend-zhqa.onrender.com/api/health
+- **Database Health Check:** https://contextvault-backend-zhqa.onrender.com/api/db-health
+- **Backend Hosting:** https://render.com/
+- **GitHub Repository:** https://github.com/thota-sathwika/ContextVault
+- **MongoDB Atlas:** https://cloud.mongodb.com/
+- **Google AI Studio:** https://aistudio.google.com/
+- **Sentry:** https://sentry.io/
 
 ---
 
