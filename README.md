@@ -726,7 +726,8 @@ Interested in Artificial Intelligence, Machine Learning, Full-Stack Development,
 ## Project Links
 
 - **🚀 Live Application:** [ContextVault Dashboard](https://contextvault-agent-memory-lvowza61f-thota-sathwika.vercel.app/)
-- **💻 Frontend Source Code:** [GitHub – ContextVault](https://github.com/thota-sathwika/ContextVault/tree/main/frontend)
+- **🎥 YouTube Demo:** [Watch Project Demonstration](https://youtu.be/06Fc0OnXivo)
+- **💻 Frontend Source Code:** [GitHub – Frontend](https://github.com/thota-sathwika/ContextVault/tree/main/frontend)
 - **⚙️ Backend Source Code:** [GitHub – Backend](https://github.com/thota-sathwika/ContextVault/tree/main/backend)
 - **📂 GitHub Repository:** [ContextVault Source Code](https://github.com/thota-sathwika/ContextVault)
 
