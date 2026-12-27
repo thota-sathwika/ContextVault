@@ -723,20 +723,23 @@ Interested in Artificial Intelligence, Machine Learning, Full-Stack Development,
 
 ---
 
-## 21. Project Links
+## Project Links
 
-- **Live Application:** https://contextvault-agent-memory-lvowza61f-thota-sathwika.vercel.app/
-- **Frontend Hosting:** https://vercel.com/
-- **Backend API:** https://contextvault-backend-zhqa.onrender.com
-- **API Documentation:** https://contextvault-backend-zhqa.onrender.com/docs
-- **Backend Health Check:** https://contextvault-backend-zhqa.onrender.com/api/health
-- **Database Health Check:** https://contextvault-backend-zhqa.onrender.com/api/db-health
-- **Backend Hosting:** https://render.com/
-- **GitHub Repository:** https://github.com/thota-sathwika/ContextVault
-- **MongoDB Atlas:** https://cloud.mongodb.com/
-- **Google AI Studio:** https://aistudio.google.com/
-- **Sentry:** https://sentry.io/
+- **🚀 Live Application:** [ContextVault Dashboard](https://contextvault-agent-memory-lvowza61f-thota-sathwika.vercel.app/)
+- **💻 Frontend Source Code:** [GitHub – ContextVault](https://github.com/thota-sathwika/ContextVault/tree/main/frontend)
+- **⚙️ Backend Source Code:** [GitHub – Backend](https://github.com/thota-sathwika/ContextVault/tree/main/backend)
+- **🔗 Backend API:** [ContextVault Backend](https://contextvault-backend-zhqa.onrender.com)
+- **📖 API Documentation:** [Swagger UI](https://contextvault-backend-zhqa.onrender.com/docs)
+- **✅ Backend Health Check:** [Check Backend Status](https://contextvault-backend-zhqa.onrender.com/api/health)
+- **🗄️ Database Health Check:** [Check MongoDB Connection](https://contextvault-backend-zhqa.onrender.com/api/db-health)
+- **📂 GitHub Repository:** [ContextVault Source Code](https://github.com/thota-sathwika/ContextVault)
 
----
+### Technologies Used
+
+- **Frontend Hosting:** [Vercel](https://vercel.com/)
+- **Backend Hosting:** [Render](https://render.com/)
+- **Database:** [MongoDB Atlas](https://cloud.mongodb.com/)
+- **AI Integration:** [Google AI Studio](https://aistudio.google.com/)
+- **Monitoring and Observability:** [Sentry](https://sentry.io/)
 
 **If you find ContextVault interesting, consider giving this repository a star!**
